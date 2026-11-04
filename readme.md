@@ -8,9 +8,11 @@ The full versions can be downloaded directly from https://krdict.korean.go.kr/do
 
 ### 25/11/2025
 
-There is a problem in the current dictionary downloads, the zip containing JSON files includes a 0 bytes entry (10_5000_20251119.json) The originin of the problem can be due to a malformation of the original XML file 10_5000_20251119.xml also available in the current downloads (mismatched tag: line 573053, column 5 - closing tag </SenseExample> is missing in line 572998), adding the closing tag seems to avoid parsers abruptly ending processing the data.
+~~There is a problem in the current dictionary downloads, the zip containing JSON files includes a 0 bytes entry (10_5000_20251119.json) The originin of the problem can be due to a malformation of the original XML file 10_5000_20251119.xml also available in the current downloads (mismatched tag: line 573053, column 5 - closing tag </SenseExample> is missing in line 572998), adding the closing tag seems to avoid parsers abruptly ending processing the data.~~
 
-I will include the fixed XML version on the repo for now (xmldict) and also added a xml to sqlite parser
+~~I will include the fixed XML version on the repo for now (xmldict) and also added a xml to sqlite parser~~
+
+An Email was sent to the Korean Language Institute to make them aware and the error has been corrected.
 
 ### json to sqlite
 
