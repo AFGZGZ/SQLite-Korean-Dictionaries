@@ -186,6 +186,6 @@ def xml_to_sqlite(folder_path, db_path, target_language):
 if __name__ == "__main__":
     xml_to_sqlite(
         folder_path="./xmldict",
-        db_path="spanish_from_xml.db",
-        target_language="스페인어"
+        db_path="english_from_xml.db",
+        target_language="영어"
     )
